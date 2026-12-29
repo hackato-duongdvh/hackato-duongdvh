@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="111" viewBox="0 0 1280 111" role="img" aria-labelledby="title">
+<title id="title">Dự án</title>
+<style><![CDATA[
+
+
+
+
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAALAABAAAAAABfgAAAJmAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVF4ANBEICoEUgRwLCgABNgIkAxAEIAWEPgcgDAcb3gTIjsJxr1lMZYjFQJR4lMTD8+ugP/fNLAREVTOtkxCpth9gledoTi9VVehDsswDpF8D/HQZOD3pJjt5i2cbD/SjiQxxvhsu+rgsi77fQv7IswS6QCMNA9B0c0mtwngwyIMcwzgGTxYoDwhJCIGy6qsvho88uYGsHIoCBMpqqaVU3C2tJ5hADl628jQ7jihB2hcRME4fEQt1YgMkygCNeWrsUACPtZ/kMtm//79L9m+0bwxx7osPSC3TGo2VEEJpCdVlaC5tXuWhgjUbSKRUElqqqaRMSFEZBDKkyOMI6T5SPlosBPEUJGSoLhOoLtcYuVzQ8KeiOD/pq6IAIYpCJZCD0khohU4oj/KAKApRr/x9Vi5tea/c/g8iK7f/akQ5Wx6XTVveLbvv/SX7HsbWR+X2P7Dl/pxXb3PfFsud4WhjZ/G2VywWj48vqn9NlUj2/s4ZVN81p6jalWleaeolZFoKlJQVGsPcopoe0gmB1DN/2lN21aJ8/99KZ9mP8Mn/hZPwyfrNn4vzRTXx7F+UlECwg5NmF/C/w4iCoZd2PWEX+A4CuQ4AU3hAPhMoZ19U8jK470+job5PaVLRa5rp7xjNtbeSllDXeFJSW02FoLyaNFfRa1pJeWW/VGVlMRUVIxKHEBHxrdyz+VwedMSGtgiELyGdohJU3VQ2VypCCHdsguSjEoauOuqqiy59a5jMMI1F6WesLVN6N40nNrdRzC8xMTZ01RlBY9MvYE/4+S1NJlAB2woyDJFCHkqQDK2thhAjTXTSySo+5El9aliGijUJc5tzw7KMqxUrdBCSt6PYeSs/CAA=) format('woff2');unicode-range:U+1ef1}
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAANYABAAAAAABsQAAAL/AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhobHhwoBmA/U1RBVF4ATBEICoIwghsLEAABNgIkAxwEIAWEPgcgDAcbhwXIrgu4w2LhN0QXJYONNvXdjYFBEfSE/ioRVGt9n9Uzj2b3kNgBs0UFJE+dO6EQwiMr+Apx79uvzd4dqkld5+93D5VGSTxSIBSaSSYUOmZmPl//9/bDTjO3xTxK08z/wrISsfz7UznZBHmYBRrEgIytwTVsVbutQC35mDTBej3/1PNeiQukNW89evQdi2KmODMz2adPyATKgBBygRAChbYqkKnTNw4gUw4VAOrumiTAt8Xb0dUhHyyX87Q4zqkinUiLgTnzfKzUFxNBog5BBp9o9mQA93X0lf37/wuyf6NvRyAXP78mdU/v0FGaEGolNJVEV4lDm0SXYMt+VEkDobty6TIhRUOAQIYUeZwj3UbS18VKEA9BQhZsRXsiZSRQqJUkHS3QfVVAkFW+SBAAhKjQANSA+qjGYmAfUOZBSNJPfnG5aFdqnpeqSidfvpQOv3hRLCydfB3ZkVdFseDEqzjyulSKI8+KEy/aFq9fG+RSEUWLwy8W6nEKnzj81Jkq9TwCrMz4iLRqUc785c8xOILz9fMjzNqxzGzTubXVufrZ8T8p/NctWneysUmPDx9G+Dhy0GzL3Fnm9H37x9caHsQnUsH3Y5cvDi3N7E73bd33o73r1/LuZ1JJw+zm0uI+cif2mTj+N3zkzPzMFTwd7zXdSt0lUK26i0LApMrv8X/WCEEanv91oS+rGoz9rTbLvoP3zy4N7989+flR+qQ92b+olkDwHn5aDNifXYKgsiYtdsbYBTWLXaACvBCocV6ty6oFAMgklJyQibwOt/0pENp6haS+R5AZ6w5yffFQpbUNrlpvdbygrDnk6nsEDZQV79xQNuYyaJBulQupJNQxjkQgcq3huObYkETn2GTQGTrt4Qg8KmQ7wrE5JFTW6NPFq3r1+r2arlSjOdbKuDVzxtPH1eyJw/MMpohdsa7Rp4eDGgcbxs1x884dNoOMQ3l3m+VxiQw2U6BF5A/iMjnGdOsmkLhEHkYXyqDpTli0u27cKonUVdIHhOb1qLz8NA==) format('woff2');unicode-range:U+20,U+44,U+6e,U+e1}
+
+
+text{font-family:JetBrains,monospace;font-weight:400}
+.pop,.flip,.drop,.ink,.trace,.mark,.flash,.noise{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+  .pop{animation:pop 12s var(--d,0s) infinite both}
+  .flip{animation:flip 12s var(--d,0s) infinite both}
+  .drop{animation:drop 12s var(--d,0s) infinite both}
+  .ink{animation:ink 12s var(--d,0s) infinite both}
+  .trace{animation:trace 12s var(--d,0s) infinite both}
+  .mark{animation:ink 12s var(--d,0s) infinite both}
+  .flash{animation:flash 12s var(--d,0s) infinite both}
+  .noise{animation:noise 12s infinite both}
+}
+@keyframes pop{0%,98%,100%{opacity:0;transform:scale(.18)}3%,93%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,98%,100%{opacity:0;transform:scaleX(.06)}4%,93%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,98%,100%{opacity:0;transform:translateY(-24px)}3%,93%{opacity:1;transform:translateY(0)}}
+@keyframes ink{0%,98%,100%{opacity:0}4%,93%{opacity:1}}
+@keyframes trace{0%,98%,100%{stroke-dashoffset:1}12%,93%{stroke-dashoffset:0}}
+@keyframes flash{0%,14%,24%,100%{opacity:0}18%{opacity:.56}}
+@keyframes noise{0%,4%,100%{opacity:1}18%,92%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.motion-only{display:none}}
+
+]]></style>
+<rect x="1" y="1" width="1278" height="109" fill="#FBF3EC" rx="15" stroke="#EAD3CC" stroke-width="2"/>
+<rect x="40" y="48" width="17" height="17" fill="#E1141A" rx="2" /><text x="75" y="70" fill="#1E0B0C" font-size="32" text-anchor="start">Dự án</text><rect x="1031" y="51" width="16" height="16" fill="#F7C6BF" rx="2" class="pop" style="--d:0.000s"/><rect x="1053" y="51" width="16" height="16" fill="#F08A80" rx="2" class="pop" style="--d:0.075s"/><rect x="1075" y="51" width="16" height="16" fill="#E1141A" rx="2" class="pop" style="--d:0.150s"/><rect x="1097" y="51" width="16" height="16" fill="#9A0B10" rx="2" class="pop" style="--d:0.225s"/><rect x="1119" y="51" width="16" height="16" fill="#F7C6BF" rx="2" class="pop" style="--d:0.300s"/><rect x="1141" y="51" width="16" height="16" fill="#F08A80" rx="2" class="pop" style="--d:0.375s"/><rect x="1163" y="51" width="16" height="16" fill="#E1141A" rx="2" class="pop" style="--d:0.450s"/><rect x="1185" y="51" width="16" height="16" fill="#9A0B10" rx="2" class="pop" style="--d:0.525s"/><rect x="1207" y="51" width="16" height="16" fill="#F7C6BF" rx="2" class="pop" style="--d:0.600s"/>
+</svg>

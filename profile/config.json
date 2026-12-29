@@ -1,0 +1,41 @@
+{
+  "username": "hackato-duongdvh",
+  "name": "Dương",
+  "fullName": "Đào Văn Hải Dương",
+  "role": "Freelancer · Làm website, video và công cụ cùng AI",
+  "location": "Phú Yên, Việt Nam",
+  "locale": "vi-VN",
+  "photo": {
+    "path": "profile/assets/portrait.webp",
+    "crop": { "left": 0, "top": 0, "width": 825, "height": 825 },
+    "silhouette": [[0.02,1],[0.02,0.91],[0.22,0.83],[0.30,0.79],[0.32,0.70],[0.26,0.63],[0.24,0.54],[0.25,0.43],[0.20,0.40],[0.19,0.28],[0.20,0.21],[0.25,0.14],[0.33,0.09],[0.43,0.07],[0.53,0.04],[0.64,0.07],[0.69,0.12],[0.74,0.20],[0.77,0.31],[0.75,0.43],[0.72,0.51],[0.70,0.58],[0.66,0.62],[0.63,0.63],[0.64,0.72],[0.70,0.80],[0.84,0.83],[0.98,0.91],[1,1]]
+  },
+  "about": [
+    { "message": "build: phát triển lộ trình học cùng AI với SkillLoop", "date": "2026-12-27" },
+    { "message": "explore: thử quy trình làm video với Creator Auto Studio", "date": "2026-12-27" },
+    { "message": "ship: đưa bộ tiện ích riêng tư Gọn lên web", "date": "2026-12-26" },
+    { "message": "init: mở tài khoản GitHub @hackato-duongdvh", "date": "2026-12-26" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    { "id": "skillloop", "name": "SkillLoop", "url": "https://github.com/duongdvh/SkillLoop", "description": "Học kỹ năng qua lộ trình thực hành và hướng dẫn từ AI.", "language": "TypeScript", "color": "#3178C6", "tags": ["AI Coach", "Học tập"] },
+    { "id": "gon", "name": "Gon", "url": "https://github.com/duongdvh/Gon", "description": "Bộ tiện ích xử lý ảnh, PDF và văn bản ngay trong trình duyệt.", "language": "JavaScript", "color": "#F1E05A", "tags": ["Tiện ích", "Riêng tư"] },
+    { "id": "creator-auto-studio", "name": "Creator-Auto-Studio", "url": "https://github.com/duongdvh/Creator-Auto-Studio", "description": "Studio trên Windows để tạo video ngắn, dùng AI Skills và lên lịch đăng.", "language": "Python", "color": "#3572A5", "tags": ["Video", "AI Skills"] },
+    { "id": "dem-ngay-yeu", "name": "DemNgayYeu", "url": "https://github.com/duongdvh/DemNgayYeu", "description": "Bộ đếm ngày yêu và nhật ký lưu kỷ niệm của các cặp đôi.", "language": "JavaScript", "color": "#F1E05A", "tags": ["Nhật ký", "Cặp đôi"] }
+  ],
+  "links": [
+    { "id": "instagram", "name": "Instagram", "icon": "instagram", "url": null },
+    { "id": "github", "name": "GitHub", "icon": "github", "url": "https://github.com/hackato-duongdvh" },
+    { "id": "linkedin", "name": "LinkedIn", "icon": "linkedin", "url": null },
+    { "id": "email", "name": "Email", "icon": "mail", "url": "mailto:duongdvh.py@gmail.com" }
+  ]
+}

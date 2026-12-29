@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="101" viewBox="0 0 295 101" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<style><![CDATA[
+
+
+
+
+
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB6AAAANuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4ATBEICoNMgwALFAABNgIkAyQEIAWEPgcgDAcbKAbILgrshmMHlQMUG0PDSngRK/ILZg0i0mmze5LePgXByQMAtfaXhC0BtISoizn9VEWVzgPzgCgA6OTk9IQjJXY1bgS2+91w4uOAA0w4TKALVOr/sv7CLaUZqur/v5/6rn2xvvjB//k0w51RppaNommjtQ1oBtE0q+RRCUbZyOptWklIXUZHgcgOaSIyunYiCBAHACiKYBBcPAQBLBER0qzF0RWgOAABAASwVNNEQHl8Yg82ZQgC0q3LYQILAQQM7WTcREIEFJACDgChZTwUQTA42ksW4oLO1l4AbVdvGUArGgEKYUhR+EBtJgAnaU7Kv/+vwvyVcoVAVjy4AVpCbwOFuAhCCAXSGKAYnTmSNRFg9MFEJBGhhAweBkElCQABDKDiyELQo4DKgTIAkNMAKGCcbQKjO9QClhCK0hyGI33AREwIjgYFDhoBIjsIkAhAGIAUUACIAcuBLJAGAAQNIEghzePyfJtYKs5344kjEU3r/q5L7Ibv18TLdvbViL0BU8+5hlqxmdGrPebcELGzLxK95ItvrMSrT/yxumpLhhM95vv47vRmxa688VepUlupWhPbbmdv3fexs49L7IQ/5xjRo8Nur6XtX6nOpUzbLvAf7jn07uiYuL3+qFn1t1blZakmfdAWUy9vXyXsyr/jQu/r9Wvea9HofF7lZGP5yuXahu7ra9ZdnKuHwBkti5fcrvgOt57aMHVTaEcXVt2xSfRGBbdMhea6wboyJWvZUmdw3Oi965oi5yK5myJrW60p+jQS+cxvpOwt3Dkv/6Jw4Yv8vHMCJXAAj1Bi65sG6A60rAn3RQTQGs6ahnMPDEys9y1kzEuAO5fXm4a/ffHzr9rK6mTzF3goAAJ/0K29FOoLqoBAwbD24qEBCUvpNcReaQV4hgBhFhFiL559NIMCPrMxiBMGjvKTUYi4i0oC59FQz2J0KGcEuuRoJ3iUUUQkEEeGy/FQMyYSh/2nkrBAFwoJRrbPhBFxCLcoHAbLdIBiWtFhODLDMYVMUdUFhWERYXQ3KDoDRyFLqKKCKiqrDK4EyiVMhppSVxsr4/B8UXpg9ppC5dFvDCdUUWl6Cun2AKqML7frRKfgUQhru8YsJpZCP7KV8vSYVNFkpKKKRuKoZ2LB1QylkNQDKq3fGygykGpBWkBIPSjBdjrzAAA=) format('woff2');unicode-range:U+45,U+61,U+69,U+6c,U+6d}
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAKQAA8AAAAABYQAAAI6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGx4cKAZgP1NUQVReADQRCApQXgsGAAE2AiQDBgQgBYQ+ByAMBxuCBMieBeUY2ts0HjhprDxwVM3PuOPh+XXP/9pn5tlIZH0JVgLdPll/Fu/9z+3WhmhIVxGNkkZSbzO9vf9vSEqURAmkADLhFmvG4cnfitTl8P7+JlBjifWwBRpiIGX1qfMwa9vGgCIvoCfW9rz7yGHmrU/peyR75B6ZzJxMKwqUVFttMXjo8giqHAoFECipqaaSQ1ufzgmU4QbP04zYqwhpe5oOjDK6mGGY/iBRApT6KiML4EWDI/092b//S/ZvtK4vzvz4Jalp+gb1FRFCcQmVZWgsrVzosYLFp0dKOaGpqorKhBTlQSBDijz2kp4gYTxmgHgFEjLJJJhFrj7ybNDgC4Vl+SGggBd0r3IggRyBaqgJyAFRbdre/VyuVvXgnZIlo0wqGevOtAdfqTx48Z019//V5qJnb9d4PfbMmfHva/SrPdv/fQ8EUtf80F+tmlnp/ZuaZT/Bt5+cOw7ffvPRz//xv/n+7F8UlUDwySC/4fD/PSFgi0jT3eUFUjywwkQSAMC4UrbLRF4CT/xpQ6jtO0jK+gAyve2HXGsLoIiaRqtFtdRQE5RWNcxlkCh3Ykr+qfJKYiIS0yVmmC7iM13YfC4Pm7MxjaDzJaQVkiAdE9lcmYhOOLMJko8kUEdtddRBh7iPww7dwKL0MpJmLG/TcGF9iqTeRMUYddR+zlPfZB4bvvyVxhNIwGZiaIAM8xBBQs0twlhKGmmnnYV8zJMxdM1FYj3B2F7dqCEDZ4X5hgjJB1HYdCPfBQA=) format('woff2');unicode-range:U+2197}
+
+text{font-family:JetBrains,monospace;font-weight:400}
+.pop,.flip,.drop,.ink,.trace,.mark,.flash,.noise{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+  .pop{animation:pop 12s var(--d,0s) infinite both}
+  .flip{animation:flip 12s var(--d,0s) infinite both}
+  .drop{animation:drop 12s var(--d,0s) infinite both}
+  .ink{animation:ink 12s var(--d,0s) infinite both}
+  .trace{animation:trace 12s var(--d,0s) infinite both}
+  .mark{animation:ink 12s var(--d,0s) infinite both}
+  .flash{animation:flash 12s var(--d,0s) infinite both}
+  .noise{animation:noise 12s infinite both}
+}
+@keyframes pop{0%,98%,100%{opacity:0;transform:scale(.18)}3%,93%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,98%,100%{opacity:0;transform:scaleX(.06)}4%,93%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,98%,100%{opacity:0;transform:translateY(-24px)}3%,93%{opacity:1;transform:translateY(0)}}
+@keyframes ink{0%,98%,100%{opacity:0}4%,93%{opacity:1}}
+@keyframes trace{0%,98%,100%{stroke-dashoffset:1}12%,93%{stroke-dashoffset:0}}
+@keyframes flash{0%,14%,24%,100%{opacity:0}18%{opacity:.56}}
+@keyframes noise{0%,4%,100%{opacity:1}18%,92%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.motion-only{display:none}}
+
+]]></style>
+<rect x="1" y="1" width="293" height="99" fill="#FBF3EC" rx="15" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="--d:0.450s"><rect x="17" y="25" width="50" height="50" fill="#F1E2DD" rx="6" /><g transform="translate(29 37) scale(1.0833333333333333)"><path d="M3 6h18v12H3zM3 7l9 6 9-6" fill="none" stroke="#9A0B10" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="83" y="60" fill="#1E0B0C" font-size="25" text-anchor="start">Email</text><text x="274" y="59" fill="#9A0B10" font-size="22" text-anchor="end">↗</text></g>
+</svg>

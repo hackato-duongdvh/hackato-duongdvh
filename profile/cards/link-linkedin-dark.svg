@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="101" viewBox="0 0 295 101" role="img" aria-labelledby="title">
+<title id="title">LinkedIn · Chưa có liên kết</title>
+<style><![CDATA[
+
+
+
+
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAKIABAAAAAABagAAAIwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVF4ANBEIClBpCwYAATYCJAMGBCAFhD4HIAwHG6EEEdWbF8h+HtjG1CcW4RshR4uhKPrw1pUu2ubdfzLj4fl18J37Zj5EVyMCiFTjSnWzHABH25ykchHxONJYUsn/jh6i/b/S33jiZkAN0TlBQwxkDeq8LOvyjQFFvkC6aAF2Hkho/T++eYuW63v0SvbIZGayVgSKAwIIRVXfEv0HDh+vsBz+BwbWUEPpadnlc9avVBJu5vI0OQ4rQNq7EgzDBTFT2+hNogiAwgAwtC+exp24k/3z36d4vWheW5z+4QupYfpabQWEUFhCeRnqS5sWLV4fWLJ+zvIoJTRUUUGZkKI0CGRIkcdh0kMkvRgziedIyILtEGauNvJ8EHf+J4r/ngHXxf+UAgnkCFRDHUAOiGqTsmJp82fF9n0RWT95PaKYzU+Lps2fFt37+ZQ3M6fO7Nmrf6fOvfv3nDmwDO81bNjoZuf9GnPWrZ41a81qIJA65rvm7vhhVqnuvxbOsh/55uOlY/DN1+9/ckZpTfYPBSUQfDVIkw34h3qElo802VRTo59oITdGLnBbJlDMXpnIi+ChPzYRqvuWSEp6S2S6O0rkmltIFFDVcLygpuoKguIqRrmIMEqdgKL/VGlFUWOxJNWxJ0XK/iJVuj+JPmlJWnVXrNB9CTUUpP2JtkuxgsiLwtDvw1AD3TGq+JTE6VXVPrF4wHppK6YQBXMY+GgBL/9KjxYzwXrYD73GtgND933d7Xxfpb0eqMew9BO6+nVjc0tt/4toJbJ3w447+QAA) format('woff2');unicode-range:U+1b0}
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAXIABAAAAAAC6wAAAVsAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjQbHhxaBmA/U1RBVF4AgRQRCAqKHIgiCzQAATYCJANeBCAFhD4HIAwHG2QJUVRy7iL7qsA2RoZ91IUiDk0ayvWOUtqgXJvE8DqKFFMR+aMbnYffXfB86aze75apexi0iOBhDUJm7x5aB8BBhFD5ou055JBQCLLbr0FgN8g4DDCKNYVPv5/7DE9eJ2rPZv7mf+KYNo6S1JpYJltIRBJHhUT+wxZmwgFiaw0J1v+fY6b7i6IBZ4LOJrSBjrooLMqikoYjGDfVNd0JLAAv8d4BneC9O9IzoO/BYOyw9soRIAcAUIQRQggRYggWi5BLLkI+BYQixQQBDDVqyOatuw8TxQEIAgAEMCy2kQJ2uzs+2E0eIIcP7nIZLJAGinXS2dPYSRQQGxwAoi8JoxAEi6OOy12EQKXUcWBXv17OsjDWg4IYhawLzR+0cwHv4tY7+t//P6H/ldku8uTn46Cmqo+AK4QgRFFACQ1MpkZa2wYF8E68U/IRpioTRiMoKQBAAA0oceQuUG8Can1QzoK8D0ABmrNF7N/skABqFNDk4Npkh93imnk6dRv0E7/w3gkCAOQatelYGvwavO01r3jWM6W6fcNPqgv4X0YRIjFBAuRDrPQ9C0E5xAP5BqwGszGDCCq3q79FoEV/qhntrE7BzQnX2rryvCpTbnLzy4ryinOciBOJp7JZ0cnxcetnMphk1qTSqETG+uNiE+m0FRsykotxLCbeOsYj2Ebx4tZK8hqep8aQJaCMmHLLdJTEKEfBKySuckWL/4h5xkHhnGQdJaB21M42Zo6jYh0jZhatPYnXlAczkENKuFxvP4UglGtDFux0rQY2rX2ZFauN5CqNVyl7zB4/YY4acrmpD4NO4i0bNtOhrrUSOS2RVgmRq6Y32hLBHY1KWEvHe1uS71j/LRJvnjtmD/vxI+bo4QaLE/r8Qv0oOW+01HGUWGreXQhpmMw1zAJE3G6CQQwQQ5nGAIvM9eMyZv7gvm2f3tSeCgMfuSV6kPlHsbEUT3SK+Tu7+cNhxArCjgQHssXGciu3VZof+/NUA7YgykBT8kZrVOt+mHlIg9FaxwdkSc0+BdLY7HGKJyXI4XAHCDgEAZ/bgZxillMc6DEWbVquXzcal7P+TARMT/dtP8V+xJuchpmwNOGAAXAAImaHE/vQASpkZsHnzZY6XJAX15pm/L+qoVbBirHfa/nvGvEPpuVEilEAeHEAcweZ6kdenC+W4EQwkG31ShvsnBsgmwMFUJ05cvB1d9T5fKGc+8iDC09+z746+AZ//vJ/8Ubmh6TygP73hRZDUUHwTDk9leVi+nPAF5gVOffKsAMNla00nbt4p7QKcMqNMdpBjc/tIsMJbcRM27ZkLOA7pY+eso9+0U9a5zmgzFqY4fKoUEh53AxCrt8w78e7fYZvyj/k+40H9uzbw8N/9PtNI36i/1b/cMpvtr+wfw9qKhEgTLkcVYHKkVo6UYW7ygrSLhzp35XWhT2pT98gCDVLx/D0n9BzBFBLnWs/nXsuf/VvUa1/AHx87YUT8/EfXfn5L2egVn36XxBGASDws3Wq4wD+vztnIBTxsjzOyRCOgwcDsEHSkVGn13BuVN0ZLPt5AN+SZsQoASrdTZQXCUt+mkYBlhQacWLAm/w504Qan9AUeVyiaVa7h+YwWwstRJXd1DAzTeQRyKFswOHhknwbY665AAMc1KNLXLcdBsV18jQ6ppmnVZtBOzUbtFG/OE+3AXv06NZjjoOatRrSKa7fUc36DfCg13ItNNdCCyygt7u+FG4jxXytstNGq6Q3rzqXWL9Jj15j+p+o1tUyv/a6Du+guQud1+3Xr0e7Zo206zYYMqhNj34sy3Seuwb1GrDSPPO08sD0IQ3mavz2cfMkTDrvucEZNIViQbOFQEh9VYJ2bgcAAA==) format('woff2');unicode-range:U+20,U+43,U+49,U+4c,U+61,U+63,U+64,U+65,U+68,U+69,U+6b,U+6c,U+6e,U+74,U+ea,U+f3,U+1ebf}
+
+
+text{font-family:JetBrains,monospace;font-weight:400}
+.pop,.flip,.drop,.ink,.trace,.mark,.flash,.noise{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+  .pop{animation:pop 12s var(--d,0s) infinite both}
+  .flip{animation:flip 12s var(--d,0s) infinite both}
+  .drop{animation:drop 12s var(--d,0s) infinite both}
+  .ink{animation:ink 12s var(--d,0s) infinite both}
+  .trace{animation:trace 12s var(--d,0s) infinite both}
+  .mark{animation:ink 12s var(--d,0s) infinite both}
+  .flash{animation:flash 12s var(--d,0s) infinite both}
+  .noise{animation:noise 12s infinite both}
+}
+@keyframes pop{0%,98%,100%{opacity:0;transform:scale(.18)}3%,93%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,98%,100%{opacity:0;transform:scaleX(.06)}4%,93%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,98%,100%{opacity:0;transform:translateY(-24px)}3%,93%{opacity:1;transform:translateY(0)}}
+@keyframes ink{0%,98%,100%{opacity:0}4%,93%{opacity:1}}
+@keyframes trace{0%,98%,100%{stroke-dashoffset:1}12%,93%{stroke-dashoffset:0}}
+@keyframes flash{0%,14%,24%,100%{opacity:0}18%{opacity:.56}}
+@keyframes noise{0%,4%,100%{opacity:1}18%,92%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.motion-only{display:none}}
+
+]]></style>
+<rect x="1" y="1" width="293" height="99" fill="#140A0B" rx="15" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--d:0.300s"><rect x="17" y="25" width="50" height="50" fill="#24100F" rx="6" /><g transform="translate(29 37) scale(1.0833333333333333)"><path d="M5 9v10M5 5v.25M10 19V9m0 4c0-5 8-5 8 0v6" fill="none" stroke="#A98F8B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g><text x="83" y="48" fill="#FBF3EC" font-size="25" text-anchor="start">LinkedIn</text><text x="83" y="73" fill="#A98F8B" font-size="15" text-anchor="start">Chưa có liên kết</text></g>
+</svg>
